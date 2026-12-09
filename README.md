@@ -42,8 +42,8 @@ Sorted hash manifest and, when verifying, added, missing, and changed path lists
 ## Library
 
 ```js
-import { run } from './index.mjs';
-const result = await run({"files":{"empty.txt":""}});
+import { run } from "./index.mjs";
+const result = await run({ files: { "empty.txt": "" } });
 ```
 
 The CLI accepts a UTF-8 JSON file path as its only argument, or reads JSON from standard input. It writes JSON to stdout. Invalid input produces an error on stderr and exit code 1. It does not modify input files.
