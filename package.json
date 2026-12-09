@@ -1,0 +1,16 @@
+{
+  "name": "text-checksum-manifest",
+  "version": "0.1.0",
+  "description": "Create and verify SHA-256 manifests for UTF-8 text file bundles.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test",
+    "start": "node cli.mjs"
+  },
+  "exports": "./index.mjs"
+}
